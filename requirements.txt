@@ -1,0 +1,23 @@
+# Real Estate AI Video Generator
+# Gerador de vídeos imobiliários verticais (9:16) a partir de fotografias,
+# com modelos open-source locais (Wan2.1 / CogVideoX / SVD) e fallback
+# Ken Burns sem GPU para demonstração imediata.
+
+gradio>=4.44.0
+# --- Vídeo / IA (GPU recomendado; ver README para instalação CUDA/MPS) ---
+torch>=2.3.0
+diffusers>=0.30.0
+transformers>=4.42.0
+accelerate>=0.33.0
+safetensors>=0.4.3
+# --- Imagem / Vídeo (CPU) ---
+Pillow>=10.4.0
+opencv-python-headless>=4.9.0
+imageio>=2.37.0
+imageio-ffmpeg>=0.5.0
+numpy>=1.26.0
+# --- Áudio ---
+pydub>=0.25.1
+# Utilitários
+python-dotenv>=1.0.1
+huggingface-hub>=0.24.0

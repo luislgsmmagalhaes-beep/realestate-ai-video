@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+outputs/
+.cache/
+*.mp4
+*.wav
+*.pt
+*.bin
+*.safetensors
+.DS_Store

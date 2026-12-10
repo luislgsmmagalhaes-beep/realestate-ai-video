@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      - HF_HOME=/app/.cache/huggingface
+    volumes:
+      - ./outputs:/app/outputs
+      - hf_cache:/app/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    # Sem GPU? Remova o bloco `deploy` acima — a app usa o fallback Ken Burns (CPU).
+
+volumes:
+  hf_cache:
